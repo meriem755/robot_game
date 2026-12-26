@@ -1,4 +1,4 @@
-"""Logique du robot (sans pygame) : la grille, la recherche et la partie."""
+"""Logique du robot: la grille, la recherche et la partie."""
 import math
 import random
 import time
