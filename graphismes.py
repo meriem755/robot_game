@@ -2,10 +2,6 @@ import math
 import random
 import pygame
 
-# ==========================================
-# AMBIANCE : Zelda x WALL-E
-# Terre poussiéreuse, ferraille rouillée, une petite pousse verte
-# ==========================================
 
 FOND = (120, 85, 50)
 
@@ -264,7 +260,7 @@ def dessiner_robot(ecran, ligne, colonne, taille):
 
 
 # ==========================================
-# CAMERA + MINI-CARTE (pour les grandes grilles)
+# CAMERA
 # ==========================================
 
 def calculer_camera(robot_ligne, robot_colonne, lignes, colonnes,
