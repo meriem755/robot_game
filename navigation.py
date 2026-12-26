@@ -5,7 +5,7 @@ import time
 
 
 def limite_ms(n):
-    """Limite du professeur : T(m) = 60 + m ln(m / 60)."""
+    """Limite : T(m) = 60 + m ln(m / 60)."""
     return 60 + n * math.log(n / 60)
 
 
